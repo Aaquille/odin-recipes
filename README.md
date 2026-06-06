@@ -1,1 +1,1 @@
-# odin-recipes
+The purpose of this project is to demonstrate my HTML skills 06/06/2026
